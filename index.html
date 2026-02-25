@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hi Teddy Bear</title>
+<style>
+body { background:#0f0f0f; color:#fff; font-family:Arial; text-align:center; padding-top:100px; }
+input { padding:12px; font-size:18px; border-radius:5px; border:none; }
+button { padding:12px 20px; font-size:18px; border:none; border-radius:5px; cursor:pointer; background:#fff; color:#000; }
+#message { margin-top:40px; max-width:600px; margin:auto; white-space:pre-line; line-height:1.8; font-size:18px; border-right:2px solid white; display:inline-block; padding-right:5px; }
+</style>
+</head>
+<body>
+
+<h2>Enter your code</h2>
+<input type="text" id="codeInput" placeholder="Enter code here">
+<button onclick="checkCode()">Submit</button>
+<div id="message"></div>
+
+<script>
+var fullMessage = `
+If you're reading this, it means nahanap mo yung code.
+At somehow… hindi na rin ako nagtataka. Kasi ikaw yung tipo ng tao na marunong hanapin kung saan siya dapat pumunta… lalo na kung papunta sakin.
+
+Ang dami na nating quiet moments na hanggang ngayon naka-ukit pa rin sa puso ko.
+
+Yung mga umaga na ikaw yung una kong nababasa — yung simpleng “morning mahal” mo na parang biglang nagiging okay yung buong araw ko.
+Yung mga calls natin na kahit wala naman tayong ginagawa, ayaw nating ibaba… kasi sapat na yung nandiyan ka.
+Yung mga ngiti mo na kahit screen lang ang pagitan, ramdam ko.
+
+Hindi mo siguro alam kung gaano ka na naging parte ng araw ko.
+Unti-unti… hanggang sa naging ikaw na yung pahinga ko.
+Yung comfort ko.
+Yung favorite notification ko.
+
+At oo, kahit gaano ka pa kaabnormal… palagi kong pipiliin manatili.
+Kasi ang totoo? Mas abnormal ako sayo. Kaya bagay tayo.
+
+Ikaw ang pipiliin ko.
+Paulit-ulit.
+Walang sawa.
+
+I love you, my teddy bear.
+Oink oink.
+
+Your Palagi
+`;
+
+function checkCode() {
+  var code = document.getElementById("codeInput").value;
+  if(code.toLowerCase() === "palagi") {
+    document.getElementById("message").innerText = fullMessage;
+  } else {
+    document.getElementById("message").innerText = "Wrong code. Try again.";
+  }
+}
+</script>
+
+</body>
+</html>
